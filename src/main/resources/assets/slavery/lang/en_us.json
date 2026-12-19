@@ -1,0 +1,29 @@
+{
+  "entity.slavery.slave": "Slave",
+  "item.slavery.shackles": "Shackles",
+  "item.slavery.key": "Shackle Key",
+  "item.slavery.whip": "Whip",
+  "item.slavery.slave_spawn_egg": "Slave Spawn Egg",
+
+  "mode.slavery.idle": "standing still",
+  "mode.slavery.follow": "following the master",
+  "mode.slavery.farm": "working the farm",
+  "mode.slavery.chop": "chopping wood",
+  "mode.slavery.mine": "mining ore",
+
+  "msg.slavery.status": "%s | %s | Food: %s/100 | Fatigue: %s%% | Loyalty: %s/100",
+  "msg.slavery.mode": "%s: %s",
+  "msg.slavery.collected": "Items collected: %s",
+  "msg.slavery.not_owner": "%s does not belong to you",
+  "msg.slavery.fed": "%s ate (food: %s/100)",
+  "msg.slavery.full": "%s is not hungry",
+  "msg.slavery.whipped": "%s works under the whip, but resentment grows",
+  "msg.slavery.freed": "%s has been freed",
+  "msg.slavery.escaped": "%s escaped and is free now!",
+  "msg.slavery.fleeing": "%s is trying to escape!",
+  "msg.slavery.rebel": "%s has rebelled and attacks you!",
+  "msg.slavery.recaptured": "%s is back in shackles",
+  "msg.slavery.enslaved": "%s is now in shackles",
+  "msg.slavery.too_strong": "%s is still too strong - weaken them first",
+  "msg.slavery.too_young": "The shackles do not fit a child"
+}

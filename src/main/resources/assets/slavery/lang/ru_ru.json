@@ -1,0 +1,29 @@
+{
+  "entity.slavery.slave": "Раб",
+  "item.slavery.shackles": "Кандалы",
+  "item.slavery.key": "Ключ от кандалов",
+  "item.slavery.whip": "Плеть",
+  "item.slavery.slave_spawn_egg": "Яйцо призыва: раб",
+
+  "mode.slavery.idle": "стоит на месте",
+  "mode.slavery.follow": "следует за хозяином",
+  "mode.slavery.farm": "работает на ферме",
+  "mode.slavery.chop": "рубит лес",
+  "mode.slavery.mine": "добывает руду",
+
+  "msg.slavery.status": "%s | %s | Сытость: %s/100 | Усталость: %s%% | Лояльность: %s/100",
+  "msg.slavery.mode": "%s: %s",
+  "msg.slavery.collected": "Забрано предметов: %s",
+  "msg.slavery.not_owner": "%s вам не принадлежит",
+  "msg.slavery.fed": "%s поел (сытость: %s/100)",
+  "msg.slavery.full": "%s не голоден",
+  "msg.slavery.whipped": "%s работает под плетью, но копит злобу",
+  "msg.slavery.freed": "%s освобождён",
+  "msg.slavery.escaped": "%s сбежал и стал свободным!",
+  "msg.slavery.fleeing": "%s пытается сбежать!",
+  "msg.slavery.rebel": "%s взбунтовался и нападает на вас!",
+  "msg.slavery.recaptured": "%s снова закован",
+  "msg.slavery.enslaved": "%s закован в кандалы",
+  "msg.slavery.too_strong": "%s ещё слишком силён — сначала его нужно ослабить",
+  "msg.slavery.too_young": "Кандалы на ребёнка не налезают"
+}

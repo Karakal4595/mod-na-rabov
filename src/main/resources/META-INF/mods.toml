@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[52,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="slavery"
+version="${mod_version}"
+displayName="Slavery (Рабство)"
+authors="You"
+description='''Рабы-NPC с реалистичными потребностями: голод, усталость, лояльность.
+Работа на ферме, в лесу и в шахте, побеги и бунты.'''
+
+[[dependencies.slavery]]
+    modId="forge"
+    mandatory=true
+    versionRange="[52,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.slavery]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21.1,1.21.2)"
+    ordering="NONE"
+    side="BOTH"
